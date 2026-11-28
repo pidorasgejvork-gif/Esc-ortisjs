@@ -4,7 +4,7 @@ from aiogram.filters import CommandStart
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-BOT_TOKEN = "ТВОЙ_ТОКЕН"
+BOT_TOKEN = "9215285496:AAFJ41aeSrjlTB0DjMMPpLdxZ0Wh1wc6MgI"
 SUPPORT_LINK = "https://t.me/coo_vernost"
 
 bot = Bot(token=BOT_TOKEN)
